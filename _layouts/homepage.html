@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ site.title | escape }}</title>
+  <meta name="description" content="{{ site.description | escape }}">
+  <link rel="icon" type="image/jpeg" href="{{ site.author.avatar | relative_url }}?v=348c727f01">
+  <link rel="canonical" href="{{ page.url | absolute_url }}">
+  <link rel="stylesheet" href="{{ '/assets/css/homepage.css' | relative_url }}">
+  <script src="{{ '/assets/js/homepage.js' | relative_url }}" defer></script>
+</head>
+<body>
+  <header>
+    <nav><div>
+      {% for item in site.data.navigation.main %}
+        <a href="{{ item.url | remove_first: '/' }}">{{ item.title | escape }}</a>
+      {% endfor %}
+      <button id="lang" aria-label="Switch to Chinese">中文</button>
+    </div></nav>
+  </header>
+  <main>
+    <aside>
+      <div class="portrait">
+        <img src="{{ site.author.avatar | relative_url }}?v=348c727f01" alt="{{ site.author.name | escape }}" width="624" height="624">
+      </div>
+      <div>
+        <h1>{{ site.author.name | escape }}</h1>
+        <p>MPhil Student · DataLab<span class="affil">DSA Thrust, HKUST(GZ)</span></p>
+        <p>{{ site.author.location | escape }}</p>
+      </div>
+      <div class="links">
+        <a href="mailto:{{ site.author.email }}"><span>✉</span>Email</a>
+        <a href="{{ site.author.googlescholar }}"><span>↗</span>Google Scholar</a>
+        <a href="https://github.com/{{ site.author.github }}"><span>↗</span>GitHub</a>
+      </div>
+    </aside>
+    <div>
+      {{ content }}
+    </div>
+  </main>
+  <dialog aria-label="Research figure">
+    <button>Close ×</button>
+    <img alt="Enlarged research figure">
+  </dialog>
+</body>
+</html>

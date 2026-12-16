@@ -1,0 +1,23 @@
+const root = document.documentElement;
+const language = document.getElementById('lang');
+const dialog = document.querySelector('dialog');
+
+language.addEventListener('click', () => {
+  // Keep the current project or publication in view when paragraphs reflow.
+  const blocks = document.querySelectorAll('section, article, .project');
+  const anchor = Array.from(blocks).filter(el => el.getBoundingClientRect().top < 105).pop();
+  const top = anchor?.getBoundingClientRect().top;
+  const chinese = root.lang === 'en';
+  root.lang = chinese ? 'zh' : 'en';
+  language.textContent = chinese ? 'English' : '中文';
+  language.setAttribute('aria-label', chinese ? '切换至英文' : 'Switch to Chinese');
+  if (anchor) window.scrollBy(0, anchor.getBoundingClientRect().top - top);
+});
+
+for (const button of document.querySelectorAll('.fig')) {
+  button.addEventListener('click', () => {
+    dialog.querySelector('img').src = button.querySelector('img').src;
+    dialog.showModal();
+  });
+}
+dialog.addEventListener('click', () => dialog.close());
