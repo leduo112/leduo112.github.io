@@ -9,8 +9,8 @@ redirect_from:
 ---
 
 <section id="about-me">
+  <p class="lead" translate="no"><span lang="en">My research interests span <b>trustworthy AI</b> and <b>data-driven modelling and optimisation of urban systems</b>, from energy use in buildings to citywide energy and transport networks.</span><span lang="zh">我的研究方向是<b>可信人工智能</b>与<b>数据驱动的城市系统建模与优化</b>，涵盖建筑用能、城市能源网络和交通系统。</span></p>
   <p translate="no"><span lang="en">I am an MPhil student in <a href="https://dsa.hkust-gz.edu.cn/">Data Science and Analytics</a> at <b>The Hong Kong University of Science and Technology (Guangzhou)</b>, advised by <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/WEI-Jiaheng/jiahengwei">Prof. Jiaheng Wei</a> and co-advised by <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/YUE-Yutao/yutaoyue">Prof. Yutao Yue</a>.</span><span lang="zh">我在香港科技大学（广州）攻读数据科学与分析研究型硕士学位，导师为 Jiaheng Wei 教授，联合导师为 Yutao Yue 教授。</span></p>
-  <p translate="no"><span lang="en">My research interests span <b>trustworthy AI</b> and <b>data-driven modelling and optimisation of urban systems</b>, from energy use in buildings to citywide energy and transport networks.</span><span lang="zh">我的研究方向是<b>可信人工智能</b>与<b>数据驱动的城市系统建模与优化</b>，涵盖建筑用能、城市能源网络和交通系统。</span></p>
   <p translate="no"><span lang="en">I earned dual bachelor’s degrees at <b>Xi’an Jiaotong University</b>, where I studied urban energy systems in <a href="https://gr.xjtu.edu.cn/web/0020210384">Prof. Lu Sun</a>’s group.</span><span lang="zh">我在西安交通大学获得双学士学位，并在孙露教授课题组开展城市能源系统研究。</span></p>
   <div class="notice" translate="no"><span lang="en">I am seeking PhD positions for <b>Fall 2027 or Spring 2028</b> and am open to research assistant roles.</span><span lang="zh">我正在寻找 <b>2027 年秋季或 2028 年春季</b>入学的博士机会，也考虑科研助理岗位。</span> <a href="mailto:{{ site.author.email }}">Email ↗</a></div>
 </section>
@@ -26,7 +26,7 @@ redirect_from:
 </section>
 
 <section id="publications">
-  <h2>Publications and Manuscripts</h2>
+  <h2>Selected Publications and Manuscripts</h2>
   <h3>Trustworthy AI</h3>
   <article>
   <button class="fig" aria-label="Enlarge figure"><img alt="tag_framework" src="/images/tag_framework.png"></button><div><div class="venue review">Under review at ICLR 2027</div>
@@ -48,24 +48,11 @@ redirect_from:
   <p><span lang="en">We project annual battery retirements in 31 provincial-level regions of China for <b>2025–2035</b> and estimate how much reuse and recycling could reduce emissions.</span><span lang="zh">我们预测中国 31 个省级地区 <b>2025—2035 年</b>的年度动力电池退役量，并评估梯次利用与再生利用的减排潜力。</span></p></div>
   </article>
   <div class="meta">* Corresponding author.　† Equal contribution.</div>
-  <h3>Other Collaborations</h3>
-  <div class="collab">
-  <h4>When Can the Runtime Take Over? A Decision-Level Audit of LLM Agent Control</h4>
-  <div class="author">Ziyang Liang, Tiantian Zhu, Haodong Wu, <b>Dongyi Zhang</b>, Letong Han, Shuyi Sun, Chang Liu, Yongqi Zhang. <i>Under review at ICLR 2027</i></div></div>
-  <div class="collab">
-  <h4>Degrees of Freedom in Multi-Agent Coordination: Between Centralized and Decentralized Regimes</h4>
-  <div class="author">Yiqing Peng, Hehai Lin, Zixuan Wang, <b>Dongyi Zhang</b>, Zhengjie Zhu, Yi Han, Yangyang Zheng, Hao Wang, Qian Li, Chengwei Qin. <i>Under review at ICLR 2027</i></div></div>
-  <div class="collab">
-  <h4>When Conversation Turns Hostile: Conversation-Observing Indirect Prompt Injection for LLM Agents</h4>
-  <div class="author">Yi Han, Zhen Sun, Zhijie Deng, Yini Huang, Yangyang Zheng, <b>Dongyi Zhang</b>, Xinlei He. <i>Under review at ICLR 2027</i></div></div>
-  <div class="collab">
-  <h4>Beyond Fixed Workflows: Requirement-Conditioned Program Synthesis for Versatile Music-Driven Video Creation</h4>
-  <div class="author">Yuhan Pu, Ziqian Mo, Zile Yang, Yini Huang, Yi Han, <b>Dongyi Zhang</b>, Aiwen Lu, Zeke Xie, Jiaheng Wei. <i>Submitted to ACL Rolling Review (October 2026)</i></div></div>
 </section>
 
 <section id="projects">
   <h2>Projects</h2>
-  <h3>The Hong Kong University of Science and Technology (Guangzhou) · MPhil Projects</h3>
+  <h3><span class="uni">The Hong Kong University of Science and Technology (Guangzhou)</span> <span class="role">MPhil Projects</span></h3>
   <div class="project">
   <div class="row">
   <h4>TAG: Multimodal Annotation-Error Diagnosis</h4><time>2026.01 – present</time></div>
@@ -81,7 +68,7 @@ redirect_from:
   <h4>Generated Music Quality Evaluation and Music-Driven Video Creation</h4><time>2026.03 – 2026.09</time></div>
   <div class="meta">DataLab · Collaboration</div>
   <p><span lang="en">We studied how to evaluate AI-generated music and create videos that follow musical cues. I contributed to music evaluation and prepared data and prompts for Beat Weaver, a system that plans video generation and editing around a soundtrack and a creative brief.</span><span lang="zh">项目涵盖生成音乐评价和音乐驱动的视频创作。我参与了音乐评价，并为 Beat Weaver 整理数据和提示词。该系统根据音乐与创作要求规划视频生成和剪辑流程。</span></p></div>
-  <h3>Xi’an Jiaotong University · Research Assistantship and Collaboration</h3>
+  <h3><span class="uni">Xi’an Jiaotong University</span> <span class="role">Research Assistantship and Collaboration</span></h3>
   <div class="project">
   <div class="row">
   <h4>EV Battery Retirement, Recycling Capacity and Emissions Savings in China</h4><time>2025.11 – present</time></div>
@@ -97,7 +84,7 @@ redirect_from:
   <h4>Carbon Emissions Simulation Platform and Emission Factor Database</h4><time>2024.07 – 2025.03</time></div>
   <div class="meta">With Xi’an Sanhao Software Co.</div>
   <p><span lang="en">This teaching platform connects everyday activities, such as commuting and using electricity, to their carbon footprint. I helped design the calculations and visualisations that show students how activity data and emission factors determine each estimate.</span><span lang="zh">该教学平台将日常通勤、用电等活动与碳排放联系起来。我参与设计核算和可视化模块，让学生能够追溯活动数据与排放因子如何共同决定估算结果。</span></p></div>
-  <h3>Xi’an Jiaotong University · Undergraduate Research</h3>
+  <h3><span class="uni">Xi’an Jiaotong University</span> <span class="role">Undergraduate Research</span></h3>
   <div class="project">
   <div class="row">
   <h4>Building-Sector Decarbonization in Xi’an</h4><time>2024 – 2025</time></div>

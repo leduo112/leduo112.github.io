@@ -21,3 +21,17 @@ for (const button of document.querySelectorAll('.fig')) {
   });
 }
 dialog.addEventListener('click', () => dialog.close());
+
+// Mark the section currently passing the sticky navigation.
+const links = Array.from(document.querySelectorAll('nav div a'));
+const sections = links.map(link => document.querySelector(link.hash));
+function markSection() {
+  const current = sections.filter(section => section.getBoundingClientRect().top < 125).pop() || sections[0];
+  links.forEach((link, index) => {
+    if (sections[index] === current) link.setAttribute('aria-current', 'location');
+    else link.removeAttribute('aria-current');
+  });
+}
+window.addEventListener('scroll', markSection, { passive: true });
+window.addEventListener('resize', markSection);
+markSection();
