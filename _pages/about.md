@@ -16,17 +16,15 @@ redirect_from:
 </section>
 
 <section id="experience">
-  <h2>Education &amp; Research Experience</h2>
+  <h2><span>Education</span></h2>
   <div class="school"><time>2025.09 – 2027.08</time><div><b>The Hong Kong University of Science and Technology (Guangzhou)</b>
   <p translate="no"><span lang="en">Master of Philosophy in Data Science and Analytics · Expected August 2027</span><span lang="zh">数据科学与分析研究型硕士 · 预计 2027 年 8 月毕业</span></p></div></div>
-  <div class="school"><time>2024.08 – 2025.07</time><div><b>Xi’an Jiaotong University</b>
-  <p translate="no"><span lang="en">Research Assistant in Prof. Lu Sun’s group</span><span lang="zh">孙露教授课题组 · 研究助理</span></p></div></div>
   <div class="school"><time>2020.08 – 2024.06</time><div><b>Xi’an Jiaotong University</b>
   <p translate="no"><span lang="en">Dual bachelor’s degrees in Science and Technology of Human Settlements (Big Data &amp; Smart City) and Accounting</span><span lang="zh">人居环境科学与技术（大数据方向）与会计学双学士学位</span></p></div></div>
 </section>
 
 <section id="publications">
-  <h2>Selected Publications and Manuscripts</h2>
+  <h2><span>Selected Publications and Manuscripts</span></h2>
   <h3>Trustworthy AI</h3>
   <article>
   <button class="fig" aria-label="Enlarge figure"><img alt="tag_framework" src="/images/tag_framework.png"></button><div><div class="venue review">Under review at ICLR 2027</div>
@@ -51,7 +49,7 @@ redirect_from:
 </section>
 
 <section id="projects">
-  <h2>Projects</h2>
+  <h2><span>Research Experience &amp; Projects</span></h2>
   <h3><span class="uni">The Hong Kong University of Science and Technology (Guangzhou)</span> <span class="role">MPhil Projects</span></h3>
   <div class="project">
   <div class="row">
@@ -69,6 +67,7 @@ redirect_from:
   <div class="meta">DataLab · Collaboration</div>
   <p><span lang="en">We studied how to evaluate AI-generated music and create videos that follow musical cues. I contributed to music evaluation and prepared data and prompts for Beat Weaver, a system that plans video generation and editing around a soundtrack and a creative brief.</span><span lang="zh">项目涵盖生成音乐评价和音乐驱动的视频创作。我参与了音乐评价，并为 Beat Weaver 整理数据和提示词。该系统根据音乐与创作要求规划视频生成和剪辑流程。</span></p></div>
   <h3><span class="uni">Xi’an Jiaotong University</span> <span class="role">Research Assistantship and Collaboration</span></h3>
+  <p class="row appointment" translate="no"><span lang="en">Research Assistant in Prof. Lu Sun’s group</span><span lang="zh">孙露教授课题组 · 研究助理</span><time>2024.08 – 2025.07</time></p>
   <div class="project">
   <div class="row">
   <h4>EV Battery Retirement, Recycling Capacity and Emissions Savings in China</h4><time>2025.11 – present</time></div>
