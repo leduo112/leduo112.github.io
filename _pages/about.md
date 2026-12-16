@@ -20,7 +20,7 @@ redirect_from:
   <div class="school"><time>2025.09 – 2027.08</time><div><b>The Hong Kong University of Science and Technology (Guangzhou)</b>
   <p translate="no"><span lang="en">Master of Philosophy in Data Science and Analytics · Expected August 2027</span><span lang="zh">数据科学与分析研究型硕士 · 预计 2027 年 8 月毕业</span></p></div></div>
   <div class="school"><time>2024.08 – 2025.07</time><div><b>Xi’an Jiaotong University</b>
-  <p>Research in Prof. Lu Sun’s group · EV battery research collaboration since November 2025</p></div></div>
+  <p translate="no"><span lang="en">Research Assistant in Prof. Lu Sun’s group</span><span lang="zh">孙露教授课题组 · 研究助理</span></p></div></div>
   <div class="school"><time>2020.08 – 2024.06</time><div><b>Xi’an Jiaotong University</b>
   <p translate="no"><span lang="en">Dual bachelor’s degrees in Science and Technology of Human Settlements (Big Data &amp; Smart City) and Accounting</span><span lang="zh">人居环境科学与技术（大数据方向）与会计学双学士学位</span></p></div></div>
 </section>
@@ -42,7 +42,7 @@ redirect_from:
   <p><span lang="en">Under the study’s adoption assumptions, rooftop solar alone could reduce annual emissions in Xi’an by <b>3.5 million tonnes in 2030</b>.</span><span lang="zh">按照研究设定的技术推广情景，预计到 <b>2030 年</b>，仅屋顶光伏一项就可使西安市当年碳排放减少约 <b>350 万吨</b>。</span></p></div>
   </article>
   <article>
-  <button class="fig" aria-label="Enlarge figure"><img alt="rcr" src="/images/rcr.png"></button><div><div class="venue planned">Planned for submission to Resources, Conservation & Recycling</div>
+  <button class="fig" aria-label="Enlarge figure"><img alt="rcr" src="/images/rcr.png"></button><div><div class="venue review" translate="no"><span lang="en">Under review</span><span lang="zh">审稿中</span></div>
   <h4>The Carbon Reduction Benefits Analysis of Recycling and Second Life for Electric Vehicle Batteries in China</h4>
   <div class="author">Chenyang Wang, <b>Dongyi Zhang</b>, Xin Sun, Lu Sun*</div>
   <p><span lang="en">We project annual battery retirements in 31 provincial-level regions of China for <b>2025–2035</b> and estimate how much reuse and recycling could reduce emissions.</span><span lang="zh">我们预测中国 31 个省级地区 <b>2025—2035 年</b>的年度动力电池退役量，并评估梯次利用与再生利用的减排潜力。</span></p></div>
@@ -85,7 +85,7 @@ redirect_from:
   <div class="project">
   <div class="row">
   <h4>EV Battery Retirement, Recycling Capacity and Emissions Savings in China</h4><time>2025.11 – present</time></div>
-  <div class="meta">Continuing collaboration with Prof. Lu Sun’s group</div>
+  <div class="meta" translate="no"><span lang="en">Ongoing collaboration with Prof. Lu Sun’s group</span><span lang="zh">与孙露教授课题组合作</span></div>
   <p><span lang="en">The volume of retired EV batteries varies across regions, and recycling capacity may not be available where it is needed. I projected when and where batteries would retire so our team could compare regional needs with recyclers’ reported output and planned capacity.</span><span lang="zh">动力电池退役的时间和规模存在地区差异，回收产能的布局可能与之不匹配。我按地区预测退役量，供团队对照回收企业的实际处理量与规划产能，评估潜在的区域供需缺口。</span></p></div>
   <div class="project">
   <div class="row">
