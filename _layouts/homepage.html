@@ -1,14 +1,14 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-language="en">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>{{ site.title | escape }}</title>
+  <title translate="no">{{ site.title | escape }}</title>
   <meta name="description" content="{{ site.description | escape }}">
   <link rel="icon" type="image/jpeg" href="{{ site.author.avatar | relative_url }}?v=348c727f01">
   <link rel="canonical" href="{{ page.url | absolute_url }}">
-  <link rel="stylesheet" href="{{ '/assets/css/homepage.css' | relative_url }}">
-  <script src="{{ '/assets/js/homepage.js' | relative_url }}" defer></script>
+  <link rel="stylesheet" href="{{ '/assets/css/homepage.css' | relative_url }}?v={{ site.time | date: '%s' }}">
+  <script src="{{ '/assets/js/homepage.js' | relative_url }}?v={{ site.time | date: '%s' }}" defer></script>
 </head>
 <body>
   <header>
@@ -27,7 +27,7 @@
         <img src="{{ site.author.avatar | relative_url }}?v=348c727f01" alt="{{ site.author.name | escape }}" width="624" height="624">
       </div>
       <div>
-        <h1>{{ site.author.name | escape }}</h1>
+        <h1 translate="no">{{ site.author.name | escape }}</h1>
         <p>MPhil Student · DataLab<span class="affil">Data Science and Analytics</span><span class="affil">HKUST(GZ)</span></p>
         <p>{{ site.author.location | escape }}</p>
       </div>

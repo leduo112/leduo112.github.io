@@ -7,8 +7,9 @@ language.addEventListener('click', () => {
   const blocks = document.querySelectorAll('section, article, .project');
   const anchor = Array.from(blocks).filter(el => el.getBoundingClientRect().top < 105).pop();
   const top = anchor?.getBoundingClientRect().top;
-  const chinese = root.lang === 'en';
-  root.lang = chinese ? 'zh' : 'en';
+  const chinese = root.dataset.language === 'en';
+  root.dataset.language = chinese ? 'zh' : 'en';
+  root.lang = root.dataset.language;
   language.textContent = chinese ? 'English' : '中文';
   language.setAttribute('aria-label', chinese ? '切换至英文' : 'Switch to Chinese');
   if (anchor) window.scrollBy(0, anchor.getBoundingClientRect().top - top);

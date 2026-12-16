@@ -24,8 +24,8 @@ button {font:inherit; color:inherit; cursor:pointer}
 a:focus-visible,button:focus-visible {outline:2px solid var(--accent); outline-offset:4px}
 h1,h2,h3,h4,p {margin:0}
 b,h1,h2,h3,h4 {color:var(--ink)}
-html[lang=en] span[lang=zh],html[lang=zh] span[lang=en] {display:none}
-html[lang=zh] p {line-height:1.7}
+html[data-language=en] span[lang=zh],html[data-language=zh] span[lang=en] {display:none}
+html[data-language=zh] p {line-height:1.7}
 header {position:sticky; top:0; z-index:2; background:var(--paper); border-bottom:1px solid var(--rule)}
 nav,main {max-width:1130px; margin:auto; padding:0 45px}
 nav {display:grid; grid-template-columns:1fr auto; align-items:center; height:60px}
@@ -51,6 +51,7 @@ section {scroll-margin-top:90px}
 section+section {margin-top:42px}
 #about-me p {max-width:82ch; text-wrap:pretty}
 #about-me p+p {margin-top:9px}
+#about-me .lead {max-width:none; padding:10px 14px; background:#f6fbf1}
 #about-me .lead b {font-weight:600; color:var(--keyword)}
 #about-me p:not(.lead) b {font-weight:500; color:inherit}
 #about-me a[href*="faculty-personal"],#about-me a[href*="xjtu"],.notice a {white-space:nowrap}
@@ -136,6 +137,7 @@ dialog button {display:block; margin-left:auto; color:var(--ink); border:none; b
   .links a {font-size:13px; gap:6px}
   section {scroll-margin-top:73px}
   section+section {margin-top:36px}
+  #about-me .lead {padding:9px 12px}
   .notice {align-items:baseline; padding:9px 12px; gap:9px}
   h2 {font-size:19px; margin-bottom:15px; text-wrap:balance}
   h2::after {display:none}
