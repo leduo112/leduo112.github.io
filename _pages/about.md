@@ -9,32 +9,32 @@ redirect_from:
 ---
 
 <section id="about-me">
-  <p><span lang="en">I am an MPhil student in the <a href="https://dsa.hkust-gz.edu.cn/">Data Science and Analytics (DSA) Thrust</a> at <b>The Hong Kong University of Science and Technology (Guangzhou)</b>, advised by <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/WEI-Jiaheng/jiahengwei">Prof. Jiaheng Wei</a> and co-advised by <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/YUE-Yutao/yutaoyue">Prof. Yutao Yue</a>.</span><span lang="zh">我在香港科技大学（广州）数据科学与分析学域攻读研究型硕士学位，导师为Jiaheng Wei 教授，联合导师为 Yutao Yue 教授。</span></p>
-  <p><span lang="en">I study <b>data quality in multimodal AI</b>, with a focus on detecting errors in the answers used to evaluate models. I also work on <b>low-carbon energy systems</b>, modelling emissions from buildings and forecasting when EV batteries will retire.</span><span lang="zh">我的研究集中在<b>多模态数据质量</b>，尤其关注如何识别模型评测数据中的答案标注错误。我也研究<b>低碳能源系统</b>，包括建筑碳排放建模和动力电池退役预测。</span></p>
-  <p><span lang="en">I earned dual bachelor’s degrees in Science and Technology of Human Settlements and Accounting at <b>Xi’an Jiaotong University</b>, where I studied urban energy systems in <a href="https://gr.xjtu.edu.cn/web/0020210384">Prof. Lu Sun</a>’s group.</span><span lang="zh">我在西安交通大学获得人居环境科学与技术和会计学双学士学位，并在孙露教授课题组开展城市能源系统研究。</span></p>
-  <div class="notice"><span lang="en">I am seeking PhD positions for <b>Fall 2027 or Spring 2028</b> and am open to research assistant roles.</span><span lang="zh">我正在寻找 <b>2027 年秋季或 2028 年春季</b>入学的博士机会，也考虑科研助理岗位。</span> <a href="mailto:{{ site.author.email }}">Email ↗</a></div>
+  <p translate="no"><span lang="en">I am an MPhil student in <a href="https://dsa.hkust-gz.edu.cn/">Data Science and Analytics</a> at <b>The Hong Kong University of Science and Technology (Guangzhou)</b>, advised by <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/WEI-Jiaheng/jiahengwei">Prof. Jiaheng Wei</a> and co-advised by <a href="https://facultyprofiles.hkust-gz.edu.cn/faculty-personal-page/YUE-Yutao/yutaoyue">Prof. Yutao Yue</a>.</span><span lang="zh">我在香港科技大学（广州）攻读数据科学与分析研究型硕士学位，导师为 Jiaheng Wei 教授，联合导师为 Yutao Yue 教授。</span></p>
+  <p translate="no"><span lang="en">My research interests span <b>trustworthy AI</b> and <b>data-driven modelling and optimisation of urban systems</b>, from energy use in buildings to citywide energy and transport networks.</span><span lang="zh">我的研究方向是<b>可信人工智能</b>与<b>数据驱动的城市系统建模与优化</b>，涵盖建筑用能、城市能源网络和交通系统。</span></p>
+  <p translate="no"><span lang="en">I earned dual bachelor’s degrees at <b>Xi’an Jiaotong University</b>, where I studied urban energy systems in <a href="https://gr.xjtu.edu.cn/web/0020210384">Prof. Lu Sun</a>’s group.</span><span lang="zh">我在西安交通大学获得双学士学位，并在孙露教授课题组开展城市能源系统研究。</span></p>
+  <div class="notice" translate="no"><span lang="en">I am seeking PhD positions for <b>Fall 2027 or Spring 2028</b> and am open to research assistant roles.</span><span lang="zh">我正在寻找 <b>2027 年秋季或 2028 年春季</b>入学的博士机会，也考虑科研助理岗位。</span> <a href="mailto:{{ site.author.email }}">Email ↗</a></div>
 </section>
 
 <section id="experience">
   <h2>Education &amp; Research Experience</h2>
   <div class="school"><time>2025.09 – 2027.08</time><div><b>The Hong Kong University of Science and Technology (Guangzhou)</b>
-  <p>MPhil in Data Science and Analytics · Expected graduation in August 2027</p></div></div>
+  <p translate="no"><span lang="en">Master of Philosophy in Data Science and Analytics · Expected August 2027</span><span lang="zh">数据科学与分析研究型硕士 · 预计 2027 年 8 月毕业</span></p></div></div>
   <div class="school"><time>2024.08 – 2025.07</time><div><b>Xi’an Jiaotong University</b>
   <p>Research in Prof. Lu Sun’s group · EV battery research collaboration since November 2025</p></div></div>
   <div class="school"><time>2020.08 – 2024.06</time><div><b>Xi’an Jiaotong University</b>
-  <p>Dual bachelor’s degrees in Science and Technology of Human Settlements (Big Data &amp; Smart City) and Accounting</p></div></div>
+  <p translate="no"><span lang="en">Dual bachelor’s degrees in Science and Technology of Human Settlements (Big Data &amp; Smart City) and Accounting</span><span lang="zh">人居环境科学与技术（大数据方向）与会计学双学士学位</span></p></div></div>
 </section>
 
 <section id="publications">
   <h2>Publications and Manuscripts</h2>
-  <h3>Data-centric AI</h3>
+  <h3>Trustworthy AI</h3>
   <article>
   <button class="fig" aria-label="Enlarge figure"><img alt="tag_framework" src="/images/tag_framework.png"></button><div><div class="venue review">Under review at ICLR 2027</div>
   <h4>TAG: Task-Conditioned Adaptive Diagnosis for Multimodal Data</h4>
   <div class="author"><b>Dongyi Zhang</b>, Yule Liu, Zhen Sun, Ziyang Liang, Yi Han, Xinlei He, Yutao Yue, Jiaheng Wei*, Zhaowei Zhu</div>
   <p><span lang="en">In five-fold cross-validation on AVA-Bench with controlled label errors, TAG improved mean AUROC by <b>1.24 percentage points</b> over the best shared strategy selected on the training folds.</span><span lang="zh">在 AVA-Bench 受控错标实验的五折交叉验证中，TAG 的平均 AUROC 比训练折选出的最佳共享策略高 <b>1.24 个百分点</b>。</span></p></div>
   </article>
-  <h3>Low-carbon Energy Systems</h3>
+  <h3>Energy and Transport Systems</h3>
   <article>
   <button class="fig" aria-label="Enlarge figure"><img alt="buildings_framework" src="/images/buildings_framework.png"></button><div><div class="venue ">Buildings, 15(12), 1989 (2025)</div>
   <h4><a href="https://doi.org/10.3390/buildings15121989">The Effect of Low-Carbon Technology on Carbon Emissions Reduction in the Building Sector: A Case Study of Xi'an, China ↗</a></h4>
@@ -65,7 +65,7 @@ redirect_from:
 
 <section id="projects">
   <h2>Projects</h2>
-  <h3>HKUST(GZ) · Graduate Research</h3>
+  <h3>The Hong Kong University of Science and Technology (Guangzhou) · MPhil Projects</h3>
   <div class="project">
   <div class="row">
   <h4>TAG: Multimodal Annotation-Error Diagnosis</h4><time>2026.01 – present</time></div>
@@ -81,7 +81,7 @@ redirect_from:
   <h4>Generated Music Quality Evaluation and Music-Driven Video Creation</h4><time>2026.03 – 2026.09</time></div>
   <div class="meta">DataLab · Collaboration</div>
   <p><span lang="en">We studied how to evaluate AI-generated music and create videos that follow musical cues. I contributed to music evaluation and prepared data and prompts for Beat Weaver, a system that plans video generation and editing around a soundtrack and a creative brief.</span><span lang="zh">项目涵盖生成音乐评价和音乐驱动的视频创作。我参与了音乐评价，并为 Beat Weaver 整理数据和提示词。该系统根据音乐与创作要求规划视频生成和剪辑流程。</span></p></div>
-  <h3>XJTU · Research Assistant</h3>
+  <h3>Xi’an Jiaotong University · Research Assistantship and Collaboration</h3>
   <div class="project">
   <div class="row">
   <h4>EV Battery Retirement, Recycling Capacity and Emissions Savings in China</h4><time>2025.11 – present</time></div>
@@ -97,7 +97,7 @@ redirect_from:
   <h4>Carbon Emissions Simulation Platform and Emission Factor Database</h4><time>2024.07 – 2025.03</time></div>
   <div class="meta">With Xi’an Sanhao Software Co.</div>
   <p><span lang="en">This teaching platform connects everyday activities, such as commuting and using electricity, to their carbon footprint. I helped design the calculations and visualisations that show students how activity data and emission factors determine each estimate.</span><span lang="zh">该教学平台将日常通勤、用电等活动与碳排放联系起来。我参与设计核算和可视化模块，让学生能够追溯活动数据与排放因子如何共同决定估算结果。</span></p></div>
-  <h3>XJTU · Undergraduate Research</h3>
+  <h3>Xi’an Jiaotong University · Undergraduate Research</h3>
   <div class="project">
   <div class="row">
   <h4>Building-Sector Decarbonization in Xi’an</h4><time>2024 – 2025</time></div>
