@@ -51,14 +51,15 @@ section {scroll-margin-top:90px}
 section+section {margin-top:42px}
 #about-me p {max-width:82ch; text-wrap:pretty}
 #about-me p+p {margin-top:9px}
-#about-me .lead {max-width:none; padding:10px 14px; background:#f6fbf1}
+#about-me .lead,.notice {border-left:3px solid var(--leaf); padding:10px 14px}
+#about-me .lead {max-width:none; background:#f6fbf1}
 #about-me .lead b {font-weight:600; color:var(--keyword)}
 #about-me p:not(.lead) b {font-weight:500; color:inherit}
 #about-me a[href*="faculty-personal"],#about-me a[href*="xjtu"],.notice a {white-space:nowrap}
 .notice {
   display:flex; align-items:center; justify-content:space-between; gap:12px;
-  margin-top:17px; background:var(--highlight); border-left:3px solid var(--leaf); color:var(--body);
-  font-size:14px; line-height:1.5; padding:10px 14px;
+  margin-top:17px; background:var(--highlight); color:var(--body);
+  font-size:14px; line-height:1.5;
 }
 .notice a {font-weight:600}
 .notice b,article p b {color:var(--keyword)}
@@ -137,8 +138,8 @@ dialog button {display:block; margin-left:auto; color:var(--ink); border:none; b
   .links a {font-size:13px; gap:6px}
   section {scroll-margin-top:73px}
   section+section {margin-top:36px}
-  #about-me .lead {padding:9px 12px}
-  .notice {align-items:baseline; padding:9px 12px; gap:9px}
+  #about-me .lead,.notice {padding:9px 12px}
+  .notice {align-items:baseline; gap:9px}
   h2 {font-size:19px; margin-bottom:15px; text-wrap:balance}
   h2::after {display:none}
   h3 {margin-top:25px}
