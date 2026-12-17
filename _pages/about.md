@@ -19,7 +19,7 @@ redirect_from:
   <h2><span>Education</span></h2>
   <div class="school"><time>2025.09 – 2027.08</time><div><b>The Hong Kong University of Science and Technology (Guangzhou)</b>
   <p translate="no"><span lang="en">Master of Philosophy in Data Science and Analytics · Expected August 2027</span><span lang="zh">数据科学与分析研究型硕士 · 预计 2027 年 8 月毕业</span></p></div></div>
-  <div class="school"><time>2020.08 – 2024.06</time><div><b>Xi’an Jiaotong University</b>
+  <div class="school"><time>2020.08 – 2025.06</time><div><b>Xi’an Jiaotong University</b>
   <p translate="no"><span lang="en">Dual bachelor’s degrees in Science and Technology of Human Settlements (Big Data &amp; Smart City) and Accounting</span><span lang="zh">人居环境科学与技术（大数据方向）与会计学双学士学位</span></p></div></div>
 </section>
 
@@ -37,13 +37,13 @@ redirect_from:
   <button class="fig" aria-label="Enlarge figure"><img alt="buildings_framework" src="/images/buildings_framework.png"></button><div><div class="venue ">Buildings, 15(12), 1989 (2025)</div>
   <h4><a href="https://doi.org/10.3390/buildings15121989">The Effect of Low-Carbon Technology on Carbon Emissions Reduction in the Building Sector: A Case Study of Xi'an, China ↗</a></h4>
   <div class="author"><b>Dongyi Zhang</b>†, Lu Sun†*, Yifan Zhang, Tianye Liu, Lu Gao, Fufu Wang, Xinting Qiao, Yuqi Liu, Jian Zuo, Yupeng Wang</div>
-  <p><span lang="en">Under the study’s adoption assumptions, rooftop solar alone could reduce annual emissions in Xi’an by <b>3.5 million tonnes in 2030</b>.</span><span lang="zh">按照研究设定的技术推广情景，预计到 <b>2030 年</b>，仅屋顶光伏一项就可使西安市当年碳排放减少约 <b>350 万吨</b>。</span></p></div>
+  <p><span lang="en">The study uses <b>scenario modelling</b> to compare how rooftop solar, better insulation and other technologies could reduce emissions from buildings in Xi’an.</span><span lang="zh">通过<b>情景模拟</b>，比较屋顶光伏、建筑保温改造等技术在西安建筑领域的减排潜力。</span></p></div>
   </article>
   <article>
   <button class="fig" aria-label="Enlarge figure"><img alt="rcr" src="/images/rcr.png"></button><div><div class="venue review" translate="no"><span lang="en">Under review</span><span lang="zh">审稿中</span></div>
   <h4>The Carbon Reduction Benefits Analysis of Recycling and Second Life for Electric Vehicle Batteries in China</h4>
   <div class="author">Chenyang Wang, <b>Dongyi Zhang</b>, Xin Sun, Lu Sun*</div>
-  <p><span lang="en">We project annual battery retirements in 31 provincial-level regions of China for <b>2025–2035</b> and estimate how much reuse and recycling could reduce emissions.</span><span lang="zh">我们预测中国 31 个省级地区 <b>2025—2035 年</b>的年度动力电池退役量，并评估梯次利用与再生利用的减排潜力。</span></p></div>
+  <p><span lang="en">The study combines provincial forecasts of EV battery retirements in China with <b>life cycle assessment</b> to estimate emissions savings from battery reuse and recycling.</span><span lang="zh">结合中国各地的动力电池退役量预测与<b>生命周期评价</b>，估算梯次利用和再生利用的减排潜力。</span></p></div>
   </article>
   <div class="meta">* Corresponding author.　† Equal contribution.</div>
 </section>
@@ -71,7 +71,6 @@ redirect_from:
   <div class="project">
   <div class="row">
   <h4>EV Battery Retirement, Recycling Capacity and Emissions Savings in China</h4><time>2025.11 – present</time></div>
-  <div class="meta" translate="no"><span lang="en">Ongoing collaboration with Prof. Lu Sun’s group</span><span lang="zh">与孙露教授课题组合作</span></div>
   <p><span lang="en">A <b>battery lifetime model</b> projects 2025–2035 retirements across 31 provincial-level regions in China to compare recycling demand with capacity.</span><span lang="zh">建立覆盖中国 31 个省级地区的<b>电池退役模型</b>，预测 2025—2035 年退役量，评估回收供需平衡。</span></p></div>
   <div class="project">
   <div class="row">
@@ -87,22 +86,22 @@ redirect_from:
   <div class="project">
   <div class="row">
   <h4>Building-Sector Decarbonization in Xi’an</h4><time>2024 – 2025</time></div>
-  <div class="meta">Undergraduate thesis · Co-first author, Buildings · ICoGB 2025 Best Student Paper Award for related work</div>
+  <div class="meta">ICoGB 2025 Best Student Paper Award for related work</div>
   <p><span lang="en"><b>Scenario analysis</b> compares how five low-carbon technologies could save energy and reduce emissions in Xi’an’s buildings.</span><span lang="zh">通过<b>情景分析</b>，比较五类建筑低碳技术在西安的节能减排潜力。</span></p></div>
   <div class="project">
   <div class="row">
   <h4>BeiDou-Based EV Charging-Station Siting</h4><time>2023.07 – 2023.09</time></div>
-  <div class="meta">Team first prize · 6th BeiDou Star Silk Road International Challenge, annual final</div>
+  <div class="meta" translate="no"><span lang="en">Peking University Summer School · First Prize, 6th “Star of Compass” Innovation &amp; Entrepreneurship Contest</span><span lang="zh">北京大学暑期学校 · 第六届“北斗之星”创新创业大赛·丝路国际挑战赛年度总决赛一等奖</span></div>
   <p><span lang="en"><b>Spatiotemporal analysis</b> of BeiDou trajectories and points of interest identifies candidate sites for EV charging stations.</span><span lang="zh">结合北斗出行轨迹和城市兴趣点（POI）数据，通过<b>时空分析</b>筛选充电站候选位置。</span></p></div>
   <div class="project">
   <div class="row">
   <h4>Predicting Hydrogen Fuel Cell Stack Performance</h4><time>2022.05 – 2023.05</time></div>
-  <div class="meta">Project lead · National undergraduate innovation programme, rated Excellent · Software copyright registered</div>
+  <div class="meta" translate="no"><span lang="en">National Undergraduate Training Program for Innovation and Entrepreneurship · Rated Excellent · Software copyright registered</span><span lang="zh">国家级大学生创新创业训练计划 · 结题优秀 · 已获软件著作权</span></div>
   <p><span lang="en">The project combines <b>physical simulation and machine learning</b> to predict hydrogen fuel cell stack performance.</span><span lang="zh">结合<b>物理仿真与机器学习</b>，预测氢燃料电池堆的性能。</span></p></div>
   <div class="project">
   <div class="row">
   <h4>Office Building Energy Use and Energy Savings Potential in Xi’an</h4><time>2022.05 – 2023.04</time></div>
-  <div class="meta">National undergraduate innovation programme, rated Excellent</div>
+  <div class="meta" translate="no"><span lang="en">National Undergraduate Training Program for Innovation and Entrepreneurship · Rated Excellent</span><span lang="zh">国家级大学生创新创业训练计划 · 结题优秀</span></div>
   <p><span lang="en">The study uses <b>data cleaning</b> to address missing and abnormal readings before comparing seasonal electricity use in Xi’an offices.</span><span lang="zh">通过<b>数据清洗</b>处理监测记录中的异常值和缺失值，分析西安办公建筑的季节用电规律。</span></p></div>
 </section>
 
