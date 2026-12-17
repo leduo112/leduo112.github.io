@@ -55,55 +55,55 @@ redirect_from:
   <div class="row">
   <h4>TAG: Multimodal Annotation-Error Diagnosis</h4><time>2026.01 – present</time></div>
   <div class="meta">DataLab · First author</div>
-  <p><span lang="en">Methods that detect incorrect answer labels in one visual task can miss errors in another. I developed TAG to adapt the detection strategy to the task and the estimated error rate, helping reviewers prioritise potentially mislabelled examples.</span><span lang="zh">适合某类视觉任务的错标检测方法，在另一类任务上可能漏掉错误。我提出的 TAG 根据任务类型和估计的错标水平调整检测策略，帮助审核者优先检查可能标错的样本。</span></p></div>
+  <p><span lang="en">TAG is a <b>task-adaptive framework</b> that uses task type and estimated noise levels to flag potential annotation errors in multimodal data.</span><span lang="zh">TAG 是一个<b>任务自适应诊断框架</b>，根据任务类型和估计的噪声水平筛查多模态数据中的标注错误。</span></p></div>
   <div class="project">
   <div class="row">
   <h4>ColorFlow – AI Agents for Retail &#124; Quality Assurance and Governance</h4><time>2025.12 – 2026.12</time></div>
   <div class="meta">Red Bird MPhil team project</div>
-  <p><span lang="en">ColorFlow helps shoppers choose products and retail staff check stock. I developed tests to assess whether the agents follow store policies and refer cases to staff when needed. In simulations, the tests uncovered an item incorrectly shortlisted for cross-selling.</span><span lang="zh">ColorFlow 为顾客提供选购建议，帮助店员查询库存。我负责质量保障与治理，评估智能体能否遵守门店规则并在必要时转交人工处理。模拟测试发现，系统将不满足库存要求的商品列入了交叉销售候选清单。</span></p></div>
+  <p><span lang="en">ColorFlow uses AI agents for retail operations. Reviewing <b>execution logs and proposed actions</b> helps identify errors and refine agent workflows.</span><span lang="zh">ColorFlow 面向零售运营，通过分析智能体的<b>运行日志和决策方案</b>，定位错误并为流程优化提供反馈。</span></p></div>
   <div class="project">
   <div class="row">
   <h4>Generated Music Quality Evaluation and Music-Driven Video Creation</h4><time>2026.03 – 2026.09</time></div>
   <div class="meta">DataLab · Collaboration</div>
-  <p><span lang="en">We studied how to evaluate AI-generated music and create videos that follow musical cues. I contributed to music evaluation and prepared data and prompts for Beat Weaver, a system that plans video generation and editing around a soundtrack and a creative brief.</span><span lang="zh">项目涵盖生成音乐评价和音乐驱动的视频创作。我参与了音乐评价，并为 Beat Weaver 整理数据和提示词。该系统根据音乐与创作要求规划视频生成和剪辑流程。</span></p></div>
+  <p><span lang="en"><b>Preference modelling</b> evaluates the quality of AI-generated music. Beat Weaver uses musical rhythm to guide <b>automated video editing</b>.</span><span lang="zh">通过<b>偏好建模</b>评估 AI 生成音乐的质量。Beat Weaver 根据音乐节奏<b>自动剪辑视频</b>。</span></p></div>
   <h3><span class="uni">Xi’an Jiaotong University</span> <span class="role">Research Assistantship and Collaboration</span></h3>
   <p class="row appointment" translate="no"><span lang="en">Research Assistant in Prof. Lu Sun’s group</span><span lang="zh">孙露教授课题组 · 研究助理</span><time>2024.08 – 2025.07</time></p>
   <div class="project">
   <div class="row">
   <h4>EV Battery Retirement, Recycling Capacity and Emissions Savings in China</h4><time>2025.11 – present</time></div>
   <div class="meta" translate="no"><span lang="en">Ongoing collaboration with Prof. Lu Sun’s group</span><span lang="zh">与孙露教授课题组合作</span></div>
-  <p><span lang="en">The volume of retired EV batteries varies across regions, and recycling capacity may not be available where it is needed. I projected when and where batteries would retire so our team could compare regional needs with recyclers’ reported output and planned capacity.</span><span lang="zh">动力电池退役的时间和规模存在地区差异，回收产能的布局可能与之不匹配。我按地区预测退役量，供团队对照回收企业的实际处理量与规划产能，评估潜在的区域供需缺口。</span></p></div>
+  <p><span lang="en">A <b>battery lifetime model</b> projects 2025–2035 retirements across 31 provincial-level regions in China to compare recycling demand with capacity.</span><span lang="zh">建立覆盖中国 31 个省级地区的<b>电池退役模型</b>，预测 2025—2035 年退役量，评估回收供需平衡。</span></p></div>
   <div class="project">
   <div class="row">
   <h4>Urban Low-Carbon Pathway Planning via Multi-Network Integration</h4><time>2024.08 – 2024.12</time></div>
   <div class="meta">Government collaboration</div>
-  <p><span lang="en">Planning urban infrastructure jointly can change the energy savings expected from individual measures. I helped analyse interactions among transport, energy, electricity, water and ecological networks. Our team modelled material and energy flows to compare potential savings and emissions reductions across scenarios.</span><span lang="zh">城市基础设施之间的相互影响会改变各项措施的节能效果。我参与分析交通、能源、电力、水与生态网络之间的联系，团队通过物质流与能量流建模，比较不同规划方案的节能与减排潜力。</span></p></div>
+  <p><span lang="en"><b>Urban systems modelling</b> compares how joint improvements to transport, energy and other networks could reduce energy use and emissions.</span><span lang="zh">通过<b>城市系统建模</b>，比较交通、能源等网络协同优化方案的节能减排潜力。</span></p></div>
   <div class="project">
   <div class="row">
   <h4>Carbon Emissions Simulation Platform and Emission Factor Database</h4><time>2024.07 – 2025.03</time></div>
   <div class="meta">With Xi’an Sanhao Software Co.</div>
-  <p><span lang="en">This teaching platform connects everyday activities, such as commuting and using electricity, to their carbon footprint. I helped design the calculations and visualisations that show students how activity data and emission factors determine each estimate.</span><span lang="zh">该教学平台将日常通勤、用电等活动与碳排放联系起来。我参与设计核算和可视化模块，让学生能够追溯活动数据与排放因子如何共同决定估算结果。</span></p></div>
+  <p><span lang="en">The <b>teaching platform</b> combines an emission factor database and calculation rules so students can simulate emissions from everyday activities.</span><span lang="zh">面向教学搭建<b>碳排放仿真平台</b>，整合排放因子数据库和核算方法，模拟不同活动产生的碳排放。</span></p></div>
   <h3><span class="uni">Xi’an Jiaotong University</span> <span class="role">Undergraduate Research</span></h3>
   <div class="project">
   <div class="row">
   <h4>Building-Sector Decarbonization in Xi’an</h4><time>2024 – 2025</time></div>
   <div class="meta">Undergraduate thesis · Co-first author, Buildings · ICoGB 2025 Best Student Paper Award for related work</div>
-  <p><span lang="en">My thesis compared five ways to cut emissions from buildings in Xi’an. Under the assumed adoption rates for 2030, advanced building materials offered the largest projected reduction overall, while rooftop solar led among the three active technologies.</span><span lang="zh">我的本科毕业研究比较了五类建筑低碳技术在西安的减排潜力。在研究设定的 2030 年技术推广情景下，先进建筑材料的预计减排贡献最大，屋顶光伏在三类主动式技术中居首。</span></p></div>
+  <p><span lang="en"><b>Scenario analysis</b> compares how five low-carbon technologies could save energy and reduce emissions in Xi’an’s buildings.</span><span lang="zh">通过<b>情景分析</b>，比较五类建筑低碳技术在西安的节能减排潜力。</span></p></div>
   <div class="project">
   <div class="row">
   <h4>BeiDou-Based EV Charging-Station Siting</h4><time>2023.07 – 2023.09</time></div>
   <div class="meta">Team first prize · 6th BeiDou Star Silk Road International Challenge, annual final</div>
-  <p><span lang="en">Our proposal combines BeiDou travel data with information on nearby destinations to identify places where drivers could charge during routine stops. I helped shortlist candidate areas for new charging stations.</span><span lang="zh">团队提出结合北斗出行轨迹与周边目的地信息，寻找适合驾驶者在日常停留期间充电的位置。我参与筛选新建充电站的候选区域。</span></p></div>
+  <p><span lang="en"><b>Spatiotemporal analysis</b> of BeiDou trajectories and points of interest identifies candidate sites for EV charging stations.</span><span lang="zh">结合北斗出行轨迹和城市兴趣点（POI）数据，通过<b>时空分析</b>筛选充电站候选位置。</span></p></div>
   <div class="project">
   <div class="row">
-  <h4>Predicting Performance Variation in Hydrogen Fuel Cell Stacks</h4><time>2022.05 – 2023.05</time></div>
+  <h4>Predicting Hydrogen Fuel Cell Stack Performance</h4><time>2022.05 – 2023.05</time></div>
   <div class="meta">Project lead · National undergraduate innovation programme, rated Excellent · Software copyright registered</div>
-  <p><span lang="en">Cells in a hydrogen fuel cell stack can perform differently. I led a team that trained a model on simulation data to estimate these differences without repeating a full physical simulation for each prediction.</span><span lang="zh">同一氢燃料电池堆内各单体的性能可能存在差异。我带领团队利用仿真数据训练预测模型，评估单体性能一致性，无需为每次预测重新运行完整的物理仿真。</span></p></div>
+  <p><span lang="en">The project combines <b>physical simulation and machine learning</b> to predict hydrogen fuel cell stack performance.</span><span lang="zh">结合<b>物理仿真与机器学习</b>，预测氢燃料电池堆的性能。</span></p></div>
   <div class="project">
   <div class="row">
   <h4>Office Building Energy Use and Energy Savings Potential in Xi’an</h4><time>2022.05 – 2023.04</time></div>
   <div class="meta">National undergraduate innovation programme, rated Excellent</div>
-  <p><span lang="en">We studied monitoring records from 60 office buildings in Xi’an. Air conditioning accounted for the largest share of recorded electricity use, making it a priority for further energy audits.</span><span lang="zh">我们分析了西安市 60 栋办公建筑的监测数据。在现有分项记录中，空调用电占比最高，可优先评估空调系统的节能潜力。</span></p></div>
+  <p><span lang="en">The study uses <b>data cleaning</b> to address missing and abnormal readings before comparing seasonal electricity use in Xi’an offices.</span><span lang="zh">通过<b>数据清洗</b>处理监测记录中的异常值和缺失值，分析西安办公建筑的季节用电规律。</span></p></div>
 </section>
 
 {% comment %}
