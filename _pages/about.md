@@ -53,56 +53,55 @@ redirect_from:
   <h3><span class="uni">The Hong Kong University of Science and Technology (Guangzhou)</span> <span class="role">MPhil Projects</span></h3>
   <div class="project">
   <div class="row">
-  <h4>TAG: Multimodal Annotation-Error Diagnosis</h4><time>2026.01 – present</time></div>
-  <div class="meta">DataLab · First author</div>
-  <p><span lang="en">TAG is a <b>task-adaptive framework</b> that uses task type and estimated noise levels to flag potential annotation errors in multimodal data.</span><span lang="zh">TAG 是一个<b>任务自适应诊断框架</b>，根据任务类型和估计的噪声水平筛查多模态数据中的标注错误。</span></p></div>
+  <h4 translate="no"><span lang="en">TAG: Task-Conditioned Adaptive Diagnosis for Multimodal Data</span><span lang="zh">TAG：面向多模态数据的任务自适应诊断</span></h4><time>2026.01 – present</time></div>
+  <p translate="no"><span lang="en">TAG uses the task type and <b>estimated noise level</b> to flag potentially mislabelled answers.</span><span lang="zh">TAG 根据任务类型和估计的<b>噪声水平</b>调整检测策略，筛查可能标错的答案。</span></p></div>
   <div class="project">
   <div class="row">
-  <h4>ColorFlow – AI Agents for Retail &#124; Quality Assurance and Governance</h4><time>2025.12 – 2026.12</time></div>
-  <div class="meta">Red Bird MPhil team project</div>
-  <p><span lang="en">ColorFlow uses AI agents for retail operations. Reviewing <b>execution logs and proposed actions</b> helps identify errors and refine agent workflows.</span><span lang="zh">ColorFlow 面向零售运营，通过分析智能体的<b>运行日志和决策方案</b>，定位错误并为流程优化提供反馈。</span></p></div>
+  <h4 translate="no"><span lang="en">ColorFlow – AI Agents for Retail</span><span lang="zh">ColorFlow 零售智能体</span></h4><time>2025.12 – 2026.12</time></div>
+  <div class="meta" translate="no"><span lang="en">Red Bird MPhil Program</span><span lang="zh">红鸟硕士项目</span></div>
+  <p translate="no"><span lang="en">The team reviews <b>agent logs</b> and proposed actions to identify errors in inventory and approval decisions.</span><span lang="zh">通过分析<b>运行日志</b>和决策方案，识别库存管理和审批流程中的错误。</span></p></div>
   <div class="project">
   <div class="row">
-  <h4>Generated Music Quality Evaluation and Music-Driven Video Creation</h4><time>2026.03 – 2026.09</time></div>
-  <div class="meta">DataLab · Collaboration</div>
-  <p><span lang="en"><b>Preference modelling</b> evaluates the quality of AI-generated music. Beat Weaver uses musical rhythm to guide <b>automated video editing</b>.</span><span lang="zh">通过<b>偏好建模</b>评估 AI 生成音乐的质量。Beat Weaver 根据音乐节奏<b>自动剪辑视频</b>。</span></p></div>
+  <h4 translate="no"><span lang="en">AI-Generated Music Evaluation and Music-Driven Video Creation</span><span lang="zh">AI 生成音乐评价与音乐驱动的视频创作</span></h4><time>2026.03 – 2026.09</time></div>
+  <p translate="no"><span lang="en"><b>Preference models</b> assess generated music. Beat Weaver uses musical cues to time video edits.</span><span lang="zh">通过<b>偏好建模</b>评估生成音乐的质量。Beat Weaver 根据音乐节奏自动剪辑视频。</span></p></div>
   <h3><span class="uni">Xi’an Jiaotong University</span> <span class="role">Research Assistantship and Collaboration</span></h3>
   <p class="row appointment" translate="no"><span lang="en">Research Assistant in Prof. Lu Sun’s group</span><span lang="zh">孙露教授课题组 · 研究助理</span><time>2024.08 – 2025.07</time></p>
   <div class="project">
   <div class="row">
-  <h4>EV Battery Retirement, Recycling Capacity and Emissions Savings in China</h4><time>2025.11 – present</time></div>
-  <p><span lang="en">A <b>battery lifetime model</b> projects 2025–2035 retirements across 31 provincial-level regions in China to compare recycling demand with capacity.</span><span lang="zh">建立覆盖中国 31 个省级地区的<b>电池退役模型</b>，预测 2025—2035 年退役量，评估回收供需平衡。</span></p></div>
+  <h4 translate="no"><span lang="en">EV Battery Retirement and Recycling Capacity in China</span><span lang="zh">中国动力电池退役预测与回收产能评估</span></h4><time>2025.11 – present</time></div>
+  <p translate="no"><span lang="en">Battery <b>retirement forecasts</b> for 31 provincial-level regions inform recycling capacity planning for 2025–2035.</span><span lang="zh"><b>预测</b>中国 31 个省级地区 2025—2035 年的动力电池退役量，评估回收产能能否满足需求。</span></p></div>
   <div class="project">
   <div class="row">
-  <h4>Urban Low-Carbon Pathway Planning via Multi-Network Integration</h4><time>2024.08 – 2024.12</time></div>
-  <div class="meta">Government collaboration</div>
-  <p><span lang="en"><b>Urban systems modelling</b> compares how joint improvements to transport, energy and other networks could reduce energy use and emissions.</span><span lang="zh">通过<b>城市系统建模</b>，比较交通、能源等网络协同优化方案的节能减排潜力。</span></p></div>
+  <h4 translate="no"><span lang="en">Urban Decarbonisation Planning through Multi-Network Integration</span><span lang="zh">基于多网融合的城镇降碳规划研究</span></h4><time>2024.08 – 2024.12</time></div>
+  <div class="meta" translate="no"><span lang="en">Government collaboration</span><span lang="zh">校地合作</span></div>
+  <p translate="no"><span lang="en"><b>Urban systems models</b> compare potential energy savings and emissions cuts across coordinated infrastructure plans.</span><span lang="zh">通过<b>城市系统建模</b>，比较交通、能源等网络协同优化方案的节能减排潜力。</span></p></div>
   <div class="project">
   <div class="row">
-  <h4>Carbon Emissions Simulation Platform and Emission Factor Database</h4><time>2024.07 – 2025.03</time></div>
-  <div class="meta">With Xi’an Sanhao Software Co.</div>
-  <p><span lang="en">The <b>teaching platform</b> combines an emission factor database and calculation rules so students can simulate emissions from everyday activities.</span><span lang="zh">面向教学搭建<b>碳排放仿真平台</b>，整合排放因子数据库和核算方法，模拟不同活动产生的碳排放。</span></p></div>
+  <h4 translate="no"><span lang="en">Carbon Emissions Simulation Platform and Emission Factor Database</span><span lang="zh">碳排放仿真平台与排放因子数据库</span></h4><time>2024.07 – 2025.03</time></div>
+  <div class="meta" translate="no"><span lang="en">Industry partner · Xi’an Three Good Software Technology Co., Ltd.</span><span lang="zh">校企合作 · 西安交通大学与西安三好软件技术股份有限公司</span></div>
+  <p translate="no"><span lang="en">Students use activity data and <b>emission factors</b> to estimate emissions from energy use and travel.</span><span lang="zh">平台整合<b>排放因子</b>与核算方法，供学生模拟用能、出行等活动的碳排放。</span></p></div>
   <h3><span class="uni">Xi’an Jiaotong University</span> <span class="role">Undergraduate Research</span></h3>
   <div class="project">
   <div class="row">
-  <h4>Building-Sector Decarbonization in Xi’an</h4><time>2024 – 2025</time></div>
-  <div class="meta">ICoGB 2025 Best Student Paper Award for related work</div>
-  <p><span lang="en"><b>Scenario analysis</b> compares how five low-carbon technologies could save energy and reduce emissions in Xi’an’s buildings.</span><span lang="zh">通过<b>情景分析</b>，比较五类建筑低碳技术在西安的节能减排潜力。</span></p></div>
+  <h4 translate="no"><span lang="en">Building-Sector Decarbonization in Xi’an</span><span lang="zh">西安市建筑部门减排研究</span></h4><time>2024 – 2025</time></div>
+  <div class="meta" translate="no"><span lang="en">Related work · ICoGB 2025 Best Student Paper Award</span><span lang="zh">相关会议成果 · ICoGB 2025 最佳学生论文奖</span></div>
+  <p translate="no"><span lang="en"><b>Scenario analysis</b> compares the potential energy and emissions savings of five low-carbon building technologies.</span><span lang="zh">通过<b>情景分析</b>，比较五类建筑低碳技术在西安的节能减排潜力。</span></p></div>
   <div class="project">
   <div class="row">
-  <h4>BeiDou-Based EV Charging-Station Siting</h4><time>2023.07 – 2023.09</time></div>
+  <h4 translate="no"><span lang="en">BeiDou-Based Spatiotemporal Planning for EV Charging Stations</span><span lang="zh">基于BDS的时空运筹——充电站规划问题</span></h4><time>2023.07 – 2023.09</time></div>
   <div class="meta" translate="no"><span lang="en">Peking University Summer School · First Prize, 6th “Star of Compass” Innovation &amp; Entrepreneurship Contest</span><span lang="zh">北京大学暑期学校 · 第六届“北斗之星”创新创业大赛·丝路国际挑战赛年度总决赛一等奖</span></div>
-  <p><span lang="en"><b>Spatiotemporal analysis</b> of BeiDou trajectories and points of interest identifies candidate sites for EV charging stations.</span><span lang="zh">结合北斗出行轨迹和城市兴趣点（POI）数据，通过<b>时空分析</b>筛选充电站候选位置。</span></p></div>
+  <p translate="no"><span lang="en">The proposal combines <b>vehicle trajectories</b> and points of interest to identify potential charging sites.</span><span lang="zh">结合北斗出行轨迹和城市兴趣点数据，通过<b>时空分析</b>筛选充电站候选位置。</span></p></div>
+  <div class="programme" translate="no"><span lang="en">National Undergraduate Training Program for Innovation and Entrepreneurship</span><span lang="zh">国家级大学生创新创业训练计划</span></div>
   <div class="project">
   <div class="row">
-  <h4>Predicting Hydrogen Fuel Cell Stack Performance</h4><time>2022.05 – 2023.05</time></div>
-  <div class="meta" translate="no"><span lang="en">National Undergraduate Training Program for Innovation and Entrepreneurship · Rated Excellent · Software copyright registered</span><span lang="zh">国家级大学生创新创业训练计划 · 结题优秀 · 已获软件著作权</span></div>
-  <p><span lang="en">The project combines <b>physical simulation and machine learning</b> to predict hydrogen fuel cell stack performance.</span><span lang="zh">结合<b>物理仿真与机器学习</b>，预测氢燃料电池堆的性能。</span></p></div>
+  <h4 translate="no"><span lang="en">Predicting Performance Consistency in Hydrogen Fuel Cell Stacks</span><span lang="zh">基于机器学习的氢燃料电堆性能一致性预测</span></h4><time>2022.05 – 2023.05</time></div>
+  <div class="meta" translate="no"><span lang="en">Rated Excellent · Software copyright registered</span><span lang="zh">结题优秀 · 已获软件著作权</span></div>
+  <p translate="no"><span lang="en">A <b>machine learning</b> model trained on simulations predicts the discharge current of each cell.</span><span lang="zh">利用<b>物理仿真</b>数据训练预测模型，估算电堆内各单体的放电电流。</span></p></div>
   <div class="project">
   <div class="row">
-  <h4>Office Building Energy Use and Energy Savings Potential in Xi’an</h4><time>2022.05 – 2023.04</time></div>
-  <div class="meta" translate="no"><span lang="en">National Undergraduate Training Program for Innovation and Entrepreneurship · Rated Excellent</span><span lang="zh">国家级大学生创新创业训练计划 · 结题优秀</span></div>
-  <p><span lang="en">The study uses <b>data cleaning</b> to address missing and abnormal readings before comparing seasonal electricity use in Xi’an offices.</span><span lang="zh">通过<b>数据清洗</b>处理监测记录中的异常值和缺失值，分析西安办公建筑的季节用电规律。</span></p></div>
+  <h4 translate="no"><span lang="en">Energy Use and Energy Savings Potential in Xi’an Office Buildings</span><span lang="zh">基于能耗监测数据分析的西安市典型办公建筑能耗与节能潜力研究</span></h4><time>2022.05 – 2023.04</time></div>
+  <div class="meta" translate="no"><span lang="en">Rated Excellent</span><span lang="zh">结题优秀</span></div>
+  <p translate="no"><span lang="en"><b>Monitoring data</b> reveal seasonal patterns in office electricity use after checks for gaps and outliers.</span><span lang="zh">通过<b>数据清洗</b>处理监测记录中的异常值和缺失值，分析西安办公建筑的季节用电规律。</span></p></div>
 </section>
 
 {% comment %}
